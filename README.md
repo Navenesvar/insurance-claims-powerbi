@@ -1,6 +1,6 @@
 # Insurance Claims & Fraud Dashboard (Power BI)
 
-!(dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Overview
 A one-page Power BI dashboard analysing 10,003 insurance claims.
